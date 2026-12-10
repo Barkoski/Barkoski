@@ -58,14 +58,14 @@ Sou **advogado previdenciarista** e, nas horas vagas, **"metido a dev"**. Comece
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Barkoski/dossie"><img src="https://raw.githubusercontent.com/Barkoski/dossie/master/assets/banner.svg?v=2026-12-10" alt="Dossiê: da conversa sobre o caso à análise organizada e conferível"></a>
+      <a href="https://github.com/Barkoski/dossie"><img src="https://raw.githubusercontent.com/Barkoski/dossie/master/assets/banner.svg?v=2026-12-10b" alt="Dossiê: da conversa sobre o caso à análise organizada e conferível"></a>
       <h3><a href="https://github.com/Barkoski/dossie">Dossiê</a></h3>
       Transforma a análise do caso em dossiê conferível: <b>tabela de provas, requisitos, cronologia, grafo e relatório</b>, com painel HTML que abre offline.
       <br><br>
       <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"> <img alt="HTML offline" src="https://img.shields.io/badge/HTML-offline-E34F26?logo=html5&logoColor=white"> <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski"><img src="https://raw.githubusercontent.com/Barkoski/advocacia-previdenciaria-barkoski/master/assets/banner.svg?v=2026-12-10" alt="Advocacia Previdenciária: documento, prova e estratégia para a prática previdenciária"></a>
+      <a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski"><img src="https://raw.githubusercontent.com/Barkoski/advocacia-previdenciaria-barkoski/master/assets/banner.svg?v=2026-12-10b" alt="Advocacia Previdenciária: documento, prova e estratégia para a prática previdenciária"></a>
       <h3><a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski">Advocacia Previdenciária</a></h3>
       Análise e redação previdenciária com <b>fontes, tabela de provas e tese adversa</b>. Revisão humana em cada entrega.
       <br><br>
@@ -74,14 +74,14 @@ Sou **advogado previdenciarista** e, nas horas vagas, **"metido a dev"**. Comece
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski-codex"><img src="https://raw.githubusercontent.com/Barkoski/advocacia-previdenciaria-barkoski-codex/main/assets/banner.svg?v=2026-12-10" alt="Previdenciário no Codex: uma análise jurídica que permite voltar à fonte"></a>
+      <a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski-codex"><img src="https://raw.githubusercontent.com/Barkoski/advocacia-previdenciaria-barkoski-codex/main/assets/banner.svg?v=2026-12-10b" alt="Previdenciário no Codex: uma análise jurídica que permite voltar à fonte"></a>
       <h3><a href="https://github.com/Barkoski/advocacia-previdenciaria-barkoski-codex">Previdenciário no Codex</a></h3>
       A mesma análise documental, com <b>matriz requisito-prova-risco</b> e revisão adversarial de minutas, para quem usa o Codex.
       <br><br>
       <img alt="Codex" src="https://img.shields.io/badge/Codex-412991?logo=openai&logoColor=white"> <img alt="Skill jurídica" src="https://img.shields.io/badge/Skill-jurídica-617da0">
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Barkoski/barkoski-auditoria-lgpd"><img src="https://raw.githubusercontent.com/Barkoski/barkoski-auditoria-lgpd/main/assets/banner.svg?v=2026-12-10" alt="Auditoria LGPD: código, dados e governança examinados com evidências"></a>
+      <a href="https://github.com/Barkoski/barkoski-auditoria-lgpd"><img src="https://raw.githubusercontent.com/Barkoski/barkoski-auditoria-lgpd/main/assets/banner.svg?v=2026-12-10b" alt="Auditoria LGPD: código, dados e governança examinados com evidências"></a>
       <h3><a href="https://github.com/Barkoski/barkoski-auditoria-lgpd">Auditoria LGPD</a></h3>
       Audita apps e sites pela LGPD: <b>fluxos de dados, código e governança</b>, com evidências, riscos e plano de ação.
       <br><br>
@@ -102,7 +102,7 @@ Sou **advogado previdenciarista** e, nas horas vagas, **"metido a dev"**. Comece
       <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white"> <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white">
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Barkoski/ponte-ia"><img src="https://raw.githubusercontent.com/Barkoski/ponte-ia/main/assets/banner.svg?v=2026-12-10" alt="Ponte IA: dois modelos na conversa, cada resposta pode ser confrontada"></a>
+      <a href="https://github.com/Barkoski/ponte-ia"><img src="https://raw.githubusercontent.com/Barkoski/ponte-ia/main/assets/banner.svg?v=2026-12-10b" alt="Ponte IA: dois modelos na conversa, cada resposta pode ser confrontada"></a>
       <h3><a href="https://github.com/Barkoski/ponte-ia">Ponte IA</a></h3>
       <b>Claude e ChatGPT na mesma conversa</b>: respostas lado a lado, debate, crítica cruzada e síntese. App para Windows.
       <br><br>
